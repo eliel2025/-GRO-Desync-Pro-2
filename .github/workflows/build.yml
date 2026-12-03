@@ -10,6 +10,7 @@ jobs:
         distribution: 'temurin'
         java-version: '17'
     - uses: android-actions/setup-android@v3
+    - uses: gradle/actions/setup-gradle@v3
     - name: Generate and Build
       run: |
         mkdir -p app/src/main/java/com/ollie/grodesync app/src/main/res/layout
