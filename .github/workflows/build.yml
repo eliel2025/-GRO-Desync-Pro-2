@@ -16,6 +16,8 @@ jobs:
       run: |
         mkdir -p app/src/main/java/com/ollie/grodesync app/src/main/res/layout
         
+        printf "android.useAndroidX=true\n" > gradle.properties
+        
         printf "pluginManagement { repositories { google(); mavenCentral(); gradlePluginPortal() } }\ndependencyResolutionManagement { repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS); repositories { google(); mavenCentral() } }\nrootProject.name = \"GRO Desync Pro\"\ninclude ':app'\n" > settings.gradle
         
         printf "plugins {\n    id 'com.android.application' version '8.1.0' apply false\n    id 'org.jetbrains.kotlin.android' version '1.9.0' apply false\n}\n" > build.gradle
